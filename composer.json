@@ -1,5 +1,6 @@
 {
     "name": "bdunogier/ezdisqus-ls",
+    "type": "exponential-extension",
     "description": "Disqus integration for eZ Publish legacy",
     "license": "GPL-3.0",
     "authors": [
@@ -14,5 +15,8 @@
     ],
     "require": {
         "ezsystems/ezpublish-legacy-installer": "~2.0"
+    },
+    "extra": {
+        "exponential": { "status": "approved" }
     }
 }

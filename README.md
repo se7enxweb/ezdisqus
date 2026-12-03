@@ -72,5 +72,4 @@ Note that above script would need to be run with `ezexec.php`:
 php bin/php/ezexec.php extension/ezdisqus/bin/php/export.php
 ```
 
-
-
+**Official status:** Officially Approved for Exponential 6.
