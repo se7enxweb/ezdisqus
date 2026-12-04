@@ -1,7 +1,7 @@
 {
-    "name": "bdunogier/ezdisqus-ls",
+    "name": "se7enxweb/ezdisqus",
     "type": "exponential-extension",
-    "description": "Disqus integration for eZ Publish legacy",
+    "description": "Integrates the Disqus commenting service into Exponential.",
     "license": "GPL-3.0",
     "authors": [
         {
